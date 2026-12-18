@@ -1,0 +1,15 @@
+/data/*
+!/data/README.md
+/paper/
+/picture/
+/output/
+__pycache__/
+*.pyc
+.env*
+*.parquet
+*.xlsx
+*.zip
+*.docx
+*.csv
+*.gguf
+*.safetensors
