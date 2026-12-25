@@ -28,3 +28,9 @@ link.py 依据股票代码、报告期、问题序号和原文核对句子。aud
 - 02_text_analysis、03_machine_learning、04_llm 分别预留给标注、传统模型、大模型实验。
 - 05_empirical_analysis 和 06_visualization 预留给统计检验与绘图。
 - data 存放本地数据。公开仓库仅提供格式说明。paper、picture 和 output 仅在本地使用。
+
+## 文本试验与台式机推理
+
+在项目根目录运行 python 02_text_analysis/pilot.py 生成开发样本，再运行 python 02_text_analysis/blind60.py 生成独立盲测表。后者不会覆盖已有文件。人工时间上限为两小时，按 [限时盲测](02_text_analysis/限时盲测.md) 执行。输出仅保存在本地 output 下。
+
+笔记本已配置 SSH 别名 desktop 且台式机 Ollama 已安装 deepseek-r1:14b 时，运行 python 04_llm/desktop_check.py。脚本通过临时 SSH 隧道将本机 127.0.0.1 的 21434 端口转发到台式机回环地址的 11434 端口，测试一条虚构问答并显示模型显存用量。该脚本不读取研究数据。
